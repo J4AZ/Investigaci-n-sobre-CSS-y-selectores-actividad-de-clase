@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarea de CSS - Gemini</title>
+</head>
+<body>
+
+    <h1>Resolución de Tarea CSS</h1>
+
+    <section>
+        <h2>1. Botón Interactivo</h2>
+        <button class="btn-hover">Pasa el mouse aquí</button>
+    </section>
+
+    <section>
+        <h2>2. Medidas Relativas en CSS</h2>
+        <p>Las medidas relativas se calculan en función de otro valor. El <strong>%</strong> suele ser relativo al elemento padre, mientras que las unidades tipográficas varían según la fuente:</p>
+        <ul>
+            <li><strong>em:</strong> Relativo al tamaño de fuente del <em>elemento actual</em> (o del padre si no está definido).</li>
+            <li><strong>rem:</strong> Relativo al tamaño de fuente del <em>elemento raíz (html)</em>. Es más predecible para accesibilidad.</li>
+            <li><strong>ex:</strong> Relativo a la "altura de la x" de la fuente actual (altura de las minúsculas).</li>
+        </ul>
+    </section>
+
+    <section class="borde-fino">
+        <h2 class="grande">3 y 4. Aplicación de Bordes y Tamaños</h2>
+        <div class="borde-medio">
+            <p>Este DIV tiene un borde de 5px sólido rojo.</p>
+        </div>
+        <article class="borde-grueso">
+            <p>Este ARTICLE tiene un borde de 10px punteado gris.</p>
+        </article>
+    </section>
+
+    <section>
+        <h2>5. Texto con Span</h2>
+        <p>Lorem ipsum dolor sit amet, <span class="azul">este texto está dentro de un span azul</span>, continuando con el resto del párrafo de relleno.</p>
+    </section>
+
+    <section>
+        <h2>6. El Modelo de Caja (Box Model)</h2>
+        <p>Todo elemento en CSS es esencialmente una caja. Se compone de:</p>
+        
+        <ul>
+            <li><strong>Content:</strong> El contenido real (texto/imágenes).</li>
+            <li><strong>Padding:</strong> Espacio transparente entre el contenido y el borde.</li>
+            <li><strong>Border:</strong> Línea que rodea el padding y el contenido.</li>
+            <li><strong>Margin:</strong> Espacio fuera del borde que separa el elemento de otros.</li>
+        </ul>
+        <div class="box-container">Ejemplo visual del modelo de caja.</div>
+    </section>
+
+    <section>
+        <h2>7. Selectores y Combinadores</h2>
+        <table>
+            <tr>
+                <th>Selector</th>
+                <th>Explicación</th>
+            </tr>
+            <tr>
+                <td><strong>p + p</strong></td>
+                <td>Selecciona el primer &lt;p&gt; que aparece inmediatamente después de otro &lt;p&gt;.</td>
+            </tr>
+            <tr>
+                <td><strong>div + p</strong></td>
+                <td>Selecciona el párrafo que es el hermano adyacente inmediato de un &lt;div&gt;.</td>
+            </tr>
+            <tr>
+                <td><strong>div > p</strong></td>
+                <td>Selecciona todos los &lt;p&gt; que son hijos directos de un &lt;div&gt;.</td>
+            </tr>
+            <tr>
+                <td><strong>p#azul</strong></td>
+                <td>Selecciona un párrafo que tenga el ID "azul".</td>
+            </tr>
+            <tr>
+                <td><strong>p ~ p</strong></td>
+                <td>Selecciona todos los párrafos que son hermanos de un párrafo anterior, aunque no sean adyacentes directos.</td>
+            </tr>
+            <tr>
+                <td><strong>h2[title ~= "otro"]</strong></td>
+                <td>Selecciona un h2 cuyo atributo "title" contenga la palabra exacta "otro" en una lista separada por espacios.</td>
+            </tr>
+            <tr>
+                <td><strong>h2[lang |= "es"]</strong></td>
+                <td>Selecciona un h2 cuyo atributo "lang" empiece por "es" (ej: "es" o "es-ES").</td>
+            </tr>
+            <tr>
+                <td><strong>[title]</strong></td>
+                <td>Para localizar elementos con el atributo "title" sin importar su valor, se usa el selector de atributo simple: <code>*[title]</code>.</td>
+            </tr>
+        </table>
+    </section>
+
+</body>
+</html>
